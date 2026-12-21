@@ -8,7 +8,7 @@
   /* فيديوهات البراجرافات — تتضاف لما تتعمل */
   var VIDEOS = {};
   /* فيديو الشرح المشترك: اعمل الـ hints بنفسك */
-  var SKILLS_VIDEO = null;
+  var SKILLS_VIDEO = { src: "hints.mp4", poster: "hints-poster.jpg" };
 
   var S = {
     view: "home",

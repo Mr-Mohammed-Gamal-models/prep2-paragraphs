@@ -28,7 +28,7 @@ window.P2 = {
         { h: "emojis and AI", s: "They express feelings with emojis and use AI to solve problems.", k: "emojis" },
         { h: "screen time", s: "They are creative and quick learners, but they must limit their screen time and balance social media with real life.", k: "screen time" }
       ],
-      model: "Gen Alpha are children were born between 2010 to 2020. They use digital devices every day. They use phones to call each other. They use tablets to read e-books. They use computers to do homework. They use smartboards in schools. They use social media every day. They share funny videos on social media. They express feelings with emojis. They follow trends on social media. They use AI to solve problems. They are creative and quick learners. Gen Alpha must limit the screen time and balance between social media and real life.",
+      model: "Gen Alpha are children who were born between 2010 and 2020. They use digital devices every day. They use phones to call each other. They use tablets to read e-books. They use computers to do homework. They use smartboards in schools. They use social media every day. They share funny videos on social media. They express feelings with emojis. They follow trends on social media. They use AI to solve problems. They are creative and quick learners. Gen Alpha must limit their screen time and balance social media with real life.",
       arText: "جيل ألفا هم الأطفال اللي اتولدو بين ٢٠١٠ و٢٠٢٠. بيستخدموا الأجهزة الرقمية كل يوم: الموبايل عشان يكلموا بعض، والتابلت عشان يقرأوا كتب إلكترونية، والكمبيوتر عشان يعملوا الواجب، والسبورة الذكية في المدارس. بيستخدموا السوشيال ميديا كل يوم، بينشروا فيديوهات مضحكة، بيعبروا عن إحساسهم بالإيموجي، وبيتبعوا الترند. بيستخدموا الذكاء الاصطناعي في حل المشاكل. هما مبدعين وسريعين في التعلم، بس لازم يقللوا وقت الشاشة ويوازنوا بين السوشيال ميديا والحياة الحقيقية."
     },
     {
@@ -44,7 +44,7 @@ window.P2 = {
         { h: "digital skills", s: "They use digital skills to solve problems.", k: "skills" },
         { h: "in common", s: "They have many things in common; they are creative and quick learners.", k: "in common" }
       ],
-      model: "Gen Z and Gen Alpha are two young generations. They are very similar. They use digital devices like computers, phones, tablets, laptops, smartboards, and headphones. Gen Z and Gen Alpha are online creators. They make short videos on social media. Gen Z and Gen Alpha share memes, and use emojis to express their feelings. They are digital natives. They use social media from a very young age. Gen Z and Gen Alpha use digital skills to solve problems. They have many things in common. They are creative and quick learners",
+      model: "Gen Z and Gen Alpha are two young generations. They are very similar. They use digital devices like computers, phones, tablets, laptops, smartboards, and headphones. Gen Z and Gen Alpha are online creators. They make short videos on social media. Gen Z and Gen Alpha share memes and use emojis to express their feelings. They are digital natives. They use social media from a very young age. Gen Z and Gen Alpha use digital skills to solve problems. They have many things in common. They are creative and quick learners.",
       arText: "جيل Z وجيل ألفا جيلين صغيرين ومتشابهين جدًا. بيستخدموا أجهزة رقمية زي الكمبيوتر والموبايل والتابلت واللابتوب والسبورة الذكية والهيدفونات. هما صناع محتوى أونلاين، بيعملوا فيديوهات قصيرة على السوشيال ميديا، وبينشروا ميمز وبيستخدموا إيموجي عشان يعبروا عن إحساسهم. هما مولودين في العصر الرقمي (digital natives) وبيستخدموا السوشيال ميديا من سن صغير جدًا. بيستخدموا مهاراتهم الرقمية في حل المشاكل، وعندهم حاجات كتير مشتركة: مبدعين وسريعين في التعلم."
     },
     {
@@ -59,7 +59,7 @@ window.P2 = {
         { h: "the club", s: "I went to the club to play sports.", k: "club" },
         { h: "the result", s: "The timetable helped me a lot. Now, I am very organized and I play sports every day.", k: "organized" }
       ],
-      model: "I had a problem in organizing my time. I couldn't do my homework and play sports. My father helped me. We made a timetable to organize my time. I slept early to get up early. I did my homework after school. I went to the club to play sports. The timetable helped me very much. Now, I am very organized. I play sports every day.",
+      model: "I had a problem with organizing my time. I couldn't do my homework or play sports. My father helped me. We made a timetable to organize my time. I went to bed early to get up early. I did my homework after school. I went to the club to play sports. The timetable helped me very much. Now, I am very organized. I play sports every day.",
       arText: "كان عندي مشكلة في تنظيم وقتي؛ مكنتش أعرف أعمل الواجب وألعب رياضة. والدي ساعدني وعملنا جدول لتنظيم وقتي. نمت بدري عشان أصحى بدري، وعملت الواجب بعد المدرسة، وروحت النادي ألعب رياضة. الجدول ساعدني جدًا. دلوقتي أنا منظم جدًا وبمارس الرياضة كل يوم."
     },
     {
@@ -75,7 +75,7 @@ window.P2 = {
         { h: "my tablet", s: "I used my tablet to search for information.", k: "tablet" },
         { h: "the result", s: "Now, I am very good at grammar and I help my friends understand it.", k: "good at" }
       ],
-      model: "I had a problem in English. I couldn't understand grammar lessons. They were very difficult. I asked my teacher to help me. He explained the lessons again. I studied every day. I watched videos on the internet. I solved many questions. I made charts to organize information. I used my tablet to search for information. Now, I am very good at grammar. I help my friends to understand grammar.",
+      model: "I had a problem with English. I couldn't understand grammar lessons. They were very difficult. I asked my teacher to help me. He explained the lessons again. I studied every day. I watched videos on the internet. I answered many questions. I made charts to organize information. I used my tablet to search for information. Now, I am very good at grammar. I help my friends to understand grammar.",
       arText: "كان عندي مشكلة في الإنجليزي؛ مكنتش أفهم دروس القواعد وكانت صعبة جدًا. طلبت من مدرسي يساعدني وشرح الدروس تاني. ذاكرت كل يوم، واتفرجت على فيديوهات على الإنترنت، وحلّيت أسئلة كتير، وعملت رسومات (charts) عشان أنظم المعلومات، واستخدمت التابلت عشان أدور على معلومات. دلوقتي أنا كويس جدًا في القواعد وبساعد أصحابي يفهموها."
     },
     {
@@ -91,7 +91,7 @@ window.P2 = {
         { h: "galleries", s: "We can see many kinds of art in galleries, and artists use their art to express emotions and ideas.", k: "galleries" },
         { h: "important", s: "Artists motivate and encourage young people, so art is very important.", k: "important" }
       ],
-      model: "There are many types of art. My favorite type of art is sculpture. My favorite artist is Mahmoud Mokhtar. He was creative and had a special style. He was a famous sculptor. He used many materials like stone and clay. He used his imagination to make many statues like Nahdet Misr statue. Artists use their art to express emotions and ideas. We can see many kinds of art in galleries. Artists motivate and encourage young people. Art is very important.",
+      model: "There are many types of art. My favorite type of art is sculpture. My favorite artist is Mahmoud Mokhtar. He was creative and had a special style. He was a famous sculptor. He used many materials like stone and clay. He used his imagination to make many statues like the Nahdet Misr statue. Artists use their art to express emotions and ideas. We can see many kinds of art in galleries. Artists motivate and encourage young people. Art is very important.",
       arText: "فيه أنواع كتير من الفن، والنوع المفضل عندي هو النحت. فناي المفضل هو محمود مختار؛ كان مبدع وعنده أسلوب خاص، وكان نحّات مشهور. استخدم مواد كتير زي الحجر والطين، واستخدم خياله عشان يعمل تماثيل كتير زي تمثال نهضة مصر. الفنانين بيستخدموا فنهم عشان يعبروا عن المشاعر والأفكار، وبنشوف أنواع كتير من الفن في المعارض. الفنانين بيحفزوا ويشجعوا الشباب، والفن مهم جدًا."
     },
     {
@@ -106,7 +106,7 @@ window.P2 = {
         { h: "Seven Wonders", s: "Petra is a special city; it is one of the New Seven Wonders of the World.", k: "wonders" },
         { h: "amazing country", s: "Jordan is an amazing country full of special places.", k: "jordan" }
       ],
-      model: "I like exploring new countries. Each Country has a special culture and nature. I want to visit Petra at Jordan. Petra is an ancient city carved into red rocks. It was a trading city. The Treasury is the most famous place in the city. Petra is a special city. It is from the new Seven wonders of the world. Jordan is an amazing Country. It is full of special places.",
+      model: "I like exploring new countries. Each country has a special culture and nature. I want to visit Petra in Jordan. Petra is an ancient city carved into red rocks. It was a trading city. The Treasury is the most famous place in the city. Petra is a special city. It is one of the New Seven Wonders of the World. Jordan is an amazing country. It is full of special places.",
       arText: "بحب أكتشف بلاد جديدة، وكل بلد عنده ثقافة وطبيعة خاصة. عايز أزور البترا في الأردن؛ البترا مدينة قديمة محفورة في صخور حمراء، وكانت مدينة تجارية، والخزنة أشهر مكان فيها. البترا مدينة مميزة وهي واحدة من عجائب الدنيا السبع الجديدة. الأردن بلد رائع ومليان أماكن مميزة."
     },
     {
@@ -122,8 +122,8 @@ window.P2 = {
         { h: "inspires", s: "He still inspires young people and scientists.", k: "inspires" },
         { h: "work hard", s: "If we work hard, we will achieve our goals.", k: "achieve" }
       ],
-      model: "Egypt has many great scientists like Dr. Ahmed Zewail. He is my role model. He studied at Alexandria University. He became a professor of chemistry. He discovered the femtosecond. He won the Nobel prize in chemistry. He was the first Egyptian to receive the Nobel prize. He still inspires young people and scientists. If we work hard, we will achieve our goals.",
-      arText: "مصر فيها علماء عظماء كتير زي د. أحمد زويل، وهو قدوتي. درس في جامعة الإسكندرية وبقى أستاذ كيمياء، واكتشف الفيمتوثانية، وكسب جايزة نوبل في الكيمياء، وكان أول مصري ياخد نوبل. لسه بيلهم الشباب والعلماء. لو اشتغلنا بجد هنحقق أهدافنا."
+      model: "Egypt has many great scientists like Dr. Ahmed Zewail. He is my role model. He studied at Alexandria University. He became a professor of chemistry. He developed femtochemistry. He won the Nobel Prize in Chemistry. He was the first Egyptian to receive the Nobel Prize. He still inspires young people and scientists. If we work hard, we will achieve our goals.",
+      arText: "مصر فيها علماء عظماء كتير زي د. أحمد زويل، وهو قدوتي. درس في جامعة الإسكندرية وبقى أستاذ كيمياء، وطوّر كيمياء الفيمتوثانية (femtochemistry)، وكسب جايزة نوبل في الكيمياء، وكان أول مصري ياخد نوبل. لسه بيلهم الشباب والعلماء. لو اشتغلنا بجد هنحقق أهدافنا."
     },
     {
       id: "p07", n: 7, unit: "g5", kind: "paragraph",
@@ -138,7 +138,7 @@ window.P2 = {
         { h: "walk or cycle", s: "We should walk or cycle to school.", k: "cycle" },
         { h: "buses", s: "We should use buses instead of cars.", k: "buses" }
       ],
-      model: "Traffic is a big Problem in my city. Traffic is a global problem. Traffic Causes air pollution. Traffic makes people very stressed. Traffic wastes time. Traffic makes the streets crowded and noisy. We must share cars. We should walk or cycle to schools. We should use buses instead of cars.",
+      model: "Traffic is a big problem in my city. Traffic is a global problem. Traffic causes air pollution. Traffic makes people very stressed. Traffic wastes time. Traffic makes the streets crowded and noisy. We must share cars. We should walk or cycle to school. We should use buses instead of cars.",
       arText: "الزحمة مشكلة كبيرة في مدينتي، وهي مشكلة عالمية كمان. الزحمة بتسبب تلوث الهوا، وبتخلي الناس متوترة جدًا، وبتضيع الوقت، وبتخلي الشوارع زحمة وصوتها عالي. لازم نتشارك العربيات، ونمشي أو نركب عجلة للمدرسة، ونستخدم الأتوبيسات بدل العربيات."
     }
   ],
