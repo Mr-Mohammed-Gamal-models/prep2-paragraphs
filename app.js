@@ -6,7 +6,7 @@
   var STORE_KEY = "p2p.v1";
 
   /* فيديوهات البراجرافات — تتضاف لما تتعمل */
-  var VIDEOS = {};
+  var VIDEOS = { p01: { src: "videos/p01.mp4", poster: "videos/p01-poster.jpg" } };
   /* فيديو الشرح المشترك: اعمل الـ hints بنفسك */
   var SKILLS_VIDEO = { src: "hints.mp4", poster: "hints-poster.jpg" };
 
