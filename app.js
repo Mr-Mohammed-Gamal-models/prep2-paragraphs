@@ -6,7 +6,16 @@
   var STORE_KEY = "p2p.v1";
 
   /* فيديوهات البراجرافات — تتضاف لما تتعمل */
-  var VIDEOS = { p01: { src: "videos/p01.mp4", poster: "videos/p01-poster.jpg" } };
+  var VIDEOS = {
+    p01: { src: "videos/p01.mp4", poster: "videos/p01-poster.jpg" },
+    p02: { src: "videos/p02.mp4", poster: "videos/p02-poster.jpg" },
+    p03a: { src: "videos/p03a.mp4", poster: "videos/p03a-poster.jpg" },
+    p03b: { src: "videos/p03b.mp4", poster: "videos/p03b-poster.jpg" },
+    p04: { src: "videos/p04.mp4", poster: "videos/p04-poster.jpg" },
+    p05: { src: "videos/p05.mp4", poster: "videos/p05-poster.jpg" },
+    p06: { src: "videos/p06.mp4", poster: "videos/p06-poster.jpg" },
+    p07: { src: "videos/p07.mp4", poster: "videos/p07-poster.jpg" }
+  };
   /* فيديو الشرح المشترك: اعمل الـ hints بنفسك */
   var SKILLS_VIDEO = { src: "hints.mp4", poster: "hints-poster.jpg" };
 
