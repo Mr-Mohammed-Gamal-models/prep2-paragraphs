@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>مراجعة ليلة الامتحان — تانية إعدادي — Mr. Mohammed Gamal</title>
+<meta name="description" content="مراجعة ليلة الامتحان — الصف الثاني الإعدادي — Mr. Mohammed Gamal">
+<link rel="stylesheet" href="style.css?v=20261227a">
+<style>
+  .en { direction: ltr; unicode-bidi: isolate; display: inline-block; text-align: left; }
+  .en.blk { display: block; text-align: left; }
+  .backlink { display: inline-flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; font-size: 12.5px; font-weight: 600; opacity: .95; }
+  .navchips { display: flex; gap: 7px; overflow-x: auto; padding: 2px 0 10px; -webkit-overflow-scrolling: touch; }
+  .navchips a { flex: 0 0 auto; background: #fff; border: 1px solid var(--line); color: var(--ink-2); text-decoration: none; font-size: 12.5px; font-weight: 700; padding: 7px 11px; border-radius: 999px; box-shadow: 0 1px 2px rgba(13,43,44,.05); }
+  .navchips a b { color: var(--teal); font-weight: 900; }
+  .sec { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 13px 13px 14px; margin: 0 0 14px; }
+  .sec > h2 { font-size: 15.5px; margin: 0 0 3px; color: var(--teal); font-weight: 900; }
+  .sec > .hint { font-size: 12px; color: var(--muted); margin: 0 0 10px; line-height: 1.5; }
+  .q { border-top: 1px dashed var(--line); padding: 11px 0 4px; }
+  .q:first-of-type { border-top: 0; padding-top: 2px; }
+  .qt { font-size: 14px; font-weight: 700; line-height: 1.6; margin: 0 0 8px; direction: ltr; text-align: left; }
+  .qt .num { color: var(--gold); font-weight: 900; margin-inline-end: 4px; }
+  .qt .en.blk { display: inline; }
+  @media (max-width: 420px) { .topbar .brand { font-size: 13.5px; } .topbar .brand small { font-size: 10px; } .topbar .sub { font-size: 11.5px; } }
+  .opts { display: grid; gap: 7px; }
+  .opt { display: flex; gap: 8px; align-items: baseline; width: 100%; text-align: right; background: #fff; border: 1.5px solid var(--line); border-radius: 11px; padding: 9px 11px; font: inherit; font-size: 13.5px; color: var(--ink); cursor: pointer; line-height: 1.5; }
+  .opt .ltr { flex: 0 0 15px; font-weight: 900; color: var(--muted); font-size: 12px; }
+  .opt .txt { flex: 1; direction: ltr; text-align: right; }
+  .opt .txt .en { display: inline; }
+  .opt:active { transform: scale(.995); }
+  .opt.right { border-color: var(--ok); background: var(--ok-soft); }
+  .opt.wrong { border-color: #d9534f; background: #fdeceb; }
+  .opt[disabled] { cursor: default; }
+  .why { margin: 8px 0 2px; font-size: 12.5px; line-height: 1.65; background: var(--gold-soft); border: 1px solid #f0dcb8; color: #6b4a10; border-radius: 10px; padding: 8px 10px; }
+  .why b { color: #8a5b0c; }
+  .reveal { margin-top: 8px; display: flex; gap: 7px; flex-direction: column; align-items: stretch; }
+  .reveal input, .reveal textarea { width: 100%; font: inherit; font-size: 13px; border: 1.5px solid var(--line); border-radius: 10px; padding: 9px 11px; background: #fff; color: var(--ink); direction: ltr; text-align: left; }
+  .reveal textarea { min-height: 58px; resize: vertical; }
+  .btn { align-self: flex-start; white-space: nowrap; border: 0; border-radius: 10px; padding: 9px 13px; font: inherit; font-size: 12.5px; font-weight: 800; background: var(--teal); color: #fff; cursor: pointer; }
+  .btn.ghost { background: var(--teal-soft); color: #0b5f59; }
+  .ans { margin-top: 8px; font-size: 13px; line-height: 1.7; background: var(--ok-soft); border: 1px solid #bfe6d6; border-radius: 10px; padding: 9px 11px; }
+  .ans .lbl { font-size: 11.5px; font-weight: 900; color: #0c6b4f; display: block; margin-bottom: 3px; }
+  .passage { background: #fdfcf9; border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; margin: 4px 0 10px; font-size: 13.5px; line-height: 1.85; }
+  .passage.eng { direction: ltr; text-align: left; }
+  .boxwords { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+  .boxwords span { background: var(--gold-soft); border: 1px solid #eed9b4; color: #7a5209; border-radius: 999px; padding: 4px 10px; font-size: 12.5px; font-weight: 800; direction: ltr; }
+  .gap { border: 0; border-bottom: 2px solid var(--teal); background: #f4fbfa; border-radius: 6px 6px 0 0; font: inherit; font-size: 13px; padding: 2px 6px; min-width: 108px; color: var(--ink); direction: ltr; text-align: center; }
+  .gap.right { border-color: var(--ok); background: var(--ok-soft); }
+  .gap.wrong { border-color: #d9534f; background: #fdeceb; }
+  .pline { margin: 0 0 9px; line-height: 2.15; }
+  .dline { margin: 0 0 6px; line-height: 2.1; font-size: 13.5px; direction: ltr; text-align: left; }
+  .who { font-weight: 900; color: var(--teal); margin-inline-end: 5px; direction: ltr; }
+  .dlgtitle { font-size: 12.5px; font-weight: 800; color: var(--gold); margin: 10px 0 6px; direction: ltr; text-align: left; }
+  .para { border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; margin: 0 0 10px; background: #fdfcf9; }
+  .para h4 { margin: 0 0 7px; font-size: 12.5px; color: #7a5209; background: var(--gold-soft); border: 1px solid #eed9b4; border-radius: 8px; padding: 5px 9px; line-height: 1.5; }
+  .para p { margin: 0; font-size: 13.5px; line-height: 1.85; direction: ltr; text-align: left; }
+  .score { position: sticky; top: 0; z-index: 5; margin: 0 0 10px; background: rgba(251,247,239,.94); backdrop-filter: blur(6px); padding: 6px 0; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+  .score b { color: var(--teal); font-size: 13.5px; }
+  .footnote { font-size: 11.5px; color: var(--muted); text-align: center; padding: 6px 0 20px; }
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<script src="exam-night-data.js?v=20261227a"></script>
+<script src="exam-night.js?v=20261227a"></script>
+</body>
+</html>

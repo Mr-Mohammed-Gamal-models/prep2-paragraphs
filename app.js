@@ -153,6 +153,12 @@
       '<span class="stat gold">' + arNum(doneCount) + " كتبتهم</span>" +
       '<span class="stat">٤ خطوات لكل براجراف</span></div></div>';
 
+    html += '<a class="examnight" href="exam-night.html" style="display:block;text-decoration:none;margin:0 0 14px;padding:14px;border-radius:16px;background:linear-gradient(135deg,#0c4f4a,#0f766e 60%,#128a7f);color:#fff;box-shadow:0 8px 22px rgba(12,79,74,.22);border-bottom:3px solid #c2740b">' +
+      '<div style="font-size:11.5px;font-weight:800;opacity:.9;letter-spacing:.3px">جديد · مراجعة ليلة الامتحان</div>' +
+      '<div style="font-size:19px;font-weight:900;margin:2px 0 4px">مراجعة ليلة الامتحان</div>' +
+      '<div style="font-size:12.5px;line-height:1.6;opacity:.95">٩٩ سؤال اختيار من متعدد · أكمل النص · قراءة · ٤٠ سؤال قصة · ٤٠ إعادة صياغة · ٧ حوارات · البراجرافات — والإجابة والشرح على طول.</div>' +
+      '<div style="margin-top:9px;display:inline-block;background:#fff;color:#0c4f4a;font-weight:900;font-size:12.5px;padding:7px 13px;border-radius:999px">افتح المراجعة ←</div></a>';
+
     html += '<div class="mapcard"><h2>🗺️ خريطة السؤال</h2>' +
       "<p>٤ خطوات تحل بيها أي سؤال كتابة في الامتحان</p><ol>" +
       D.questionMap.map(function (s) {
