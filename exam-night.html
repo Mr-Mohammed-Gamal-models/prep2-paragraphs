@@ -71,7 +71,342 @@ gtag('config', 'G-FC5S812PK8');
 <body>
 <div class="app" id="app"></div>
 <script src="exam-night-data.js?v=20261228a"></script>
-<script src="exam-night-add.js?v=20261228a"></script>
+<script>
+/* additions: exam-eve booklet 2027 */
+/* إضافات كبسولة ليلة الامتحان — أكمل النص بالكلمات اللي في الصندوق */
+(function () {
+  var D = window.EN;
+  D.boxes.push(
+    {
+      words: ["understand", "to", "about", "language", "thoughts"],
+      text: "Gen Z and Gen Alpha like short videos, emojis, and memes. Many of them care {0} the environment. They share their {1} through using technology. Both generations speak the same digital {2}. Technology helps them {3} each other and cooperate to make their world a better place.",
+      blanks: [
+        { a: "about", why: "care about = يهتم بـ، وحرف الجر اللي بييجي بعد care هو about." },
+        { a: "thoughts", why: "thoughts = أفكار، وهي اللي بيشاركوها من خلال التكنولوجيا." },
+        { a: "language", why: "digital language = لغة رقمية، وهي اللغة المشتركة بين الأجيال." },
+        { a: "understand", why: "help + مفعول + فعل في المصدر: help them understand = يساعدهم يفهموا بعض." }
+      ]
+    },
+    {
+      words: ["details", "personal", "account", "protect", "collect"],
+      text: "Online privacy is very important in today's digital world. People should be careful when sharing {0} information on the internet. Strong passwords can help {1} online data from hackers. Users should avoid posting private {2} such as addresses or phone numbers. Social media settings can be changed to improve privacy. Many websites {3} users' data, so people should read privacy policies carefully.",
+      blanks: [
+        { a: "personal", why: "personal information = معلومات شخصية، ودي اللي بنخاف نشاركها على النت." },
+        { a: "protect", why: "protect ... from = يحمي من. وبعد help الفعل بييجي في المصدر." },
+        { a: "details", why: "details = تفاصيل، زي العنوان ورقم التليفون." },
+        { a: "collect", why: "collect data = يجمع البيانات، وكثير من المواقع بيجمع بيانات المستخدمين." }
+      ]
+    },
+    {
+      words: ["safe", "responsible", "information", "passwords", "share"],
+      text: "The internet is useful for learning and communication. Students can find {0}, watch educational videos, and do research. However, they should never {1} personal information online. It is important to use strong {2} and visit safe websites. Responsible internet use helps students stay {3} and learn effectively.",
+      blanks: [
+        { a: "information", why: "information = معلومات، وهي اللي الطلبة بيلاقوها على النت." },
+        { a: "share", why: "never share = متشاركش أبدًا. وبعد never بييجي الفعل في المصدر." },
+        { a: "passwords", why: "strong passwords = كلمات سر قوية، والصفة strong بتيجي قبل الاسم." },
+        { a: "safe", why: "stay safe = تفضل في أمان، وهي صفة بعد stay." }
+      ]
+    },
+    {
+      words: ["brave", "proud", "solve", "solutions", "determination"],
+      text: "Our team faced a big obstacle. When our best player was injured, we needed to {0} this problem before the final match. We looked for different {1} and changed our plans. With great {2}, we did our best and won the game. We were all very {3} of our teamwork.",
+      blanks: [
+        { a: "solve", why: "solve a problem = يحل مشكلة. وبعد needed to بييجي الفعل في المصدر." },
+        { a: "solutions", why: "different + اسم جمع: solutions = حلول مختلفة." },
+        { a: "determination", why: "with great determination = بعزيمة كبيرة." },
+        { a: "proud", why: "proud of = فخور بـ، و very بتيجي قبل الصفة." }
+      ]
+    },
+    {
+      words: ["dirty", "jams", "stressed", "happy", "blocked"],
+      text: "Cairo is a very busy city. Every day, we find traffic {0} on its streets and highways. People drive their cars and roads get {1}. This causes pollution, making the air {2}. It also makes people feel {3} and tired from waiting.",
+      blanks: [
+        { a: "jams", why: "traffic jams = زحمة مرورية، والكلمة بتيجي جمع مع traffic." },
+        { a: "blocked", why: "get blocked = تتقفل، والصفة بتيجي بعد get." },
+        { a: "dirty", why: "make the air dirty = يخلي الهوا ملوث، صفة بعد المفعول." },
+        { a: "stressed", why: "feel stressed = يحس بالتوتر، وصفة بعد feel." }
+      ]
+    },
+    {
+      words: ["promote", "passion", "sculptor", "artworks", "symbol"],
+      text: "The exhibition showed many artworks by young artists. One {0} named Ali, displayed a statue that became a {1} of hope. He had a great {2} for his work, and he hoped his art would {3} a message of peace and understanding.",
+      blanks: [
+        { a: "sculptor", why: "sculptor = النحّات، يعني الشخص اللي بينحت التماثيل." },
+        { a: "symbol", why: "a symbol of hope = رمز للأمل." },
+        { a: "passion", why: "have a great passion for = عنده شغف كبير بـ." },
+        { a: "promote", why: "promote a message = يوصّل رسالة. وبعد would بييجي الفعل في المصدر." }
+      ]
+    },
+    {
+      words: ["industry", "symbol", "culture", "sculpt", "participated"],
+      text: "Mahmoud Mokhtar was a very important national artist. He was one of the most famous Egyptian sculptors. He learned to {0} when he was still a child. His most famous work is Nahdet Misr Statue which symbolizes Egypt's history and {1}. It became a big {2} for Egypt and was put in a public square in Cairo in 1928. Mokhtar actively {3} in the art movement, using his art to promote Egyptian identity.",
+      blanks: [
+        { a: "sculpt", why: "learn to + فعل في المصدر: sculpt = ينحت." },
+        { a: "culture", why: "history and culture = التاريخ والثقافة." },
+        { a: "symbol", why: "a big symbol for Egypt = رمز كبير لمصر." },
+        { a: "participated", why: "participate in = يشارك في، والفعل هنا في الماضي participated." }
+      ]
+    },
+    {
+      words: ["famous", "population", "explore", "continent", "capital"],
+      text: "We want to have an amazing trip this summer. Our destination is Brazil, a large country in the {0} of South America. The {1} of Brazil is Brasilia, but the most famous city is Rio de Janeiro. It has a huge {2} and many interesting places to visit. People from all over the world come to see its beaches and enjoy its atmosphere. Brazil is also known for its carnival, a {3} tradition with music and dancing, and colorful costumes. It is a wonderful country to visit and learn about different cultures.",
+      blanks: [
+        { a: "continent", why: "continent = قارة، والبرازيل في قارة أمريكا الجنوبية." },
+        { a: "capital", why: "capital = العاصمة، وعاصمة البرازيل هي برازيليا." },
+        { a: "population", why: "population = عدد السكان، و a huge population = عدد سكان ضخم." },
+        { a: "famous", why: "a famous tradition = تقليد مشهور، والصفة بتيجي قبل الاسم." }
+      ]
+    },
+    {
+      words: ["Wonders", "carved", "Wanders", "building", "trading"],
+      text: "Petra is a famous historic place in Jordan. It is an ancient city {0} into red rocks. It is over 2,000 years old and was once a rich {1} city. The most famous {2} is the Treasury, which you may know from movies. Petra is very special and is one of the New Seven {3} of the world.",
+      blanks: [
+        { a: "carved", why: "carved into = محفور في الصخر، والمدينة محفورة في الصخور الحمراء." },
+        { a: "trading", why: "a rich trading city = مدينة تجارية غنية." },
+        { a: "building", why: "building = مبنى، والـ Treasury هو أشهر مبنى في البترا." },
+        { a: "Wonders", why: "the New Seven Wonders = عجائب الدنيا السبع الجديدة، وبحرف كبير لأنها اسم." }
+      ]
+    },
+    {
+      words: ["join", "farms", "deadline", "difference", "feedback"],
+      text: "I'm Yasmeen. I am working on a new project. I'm designing a solar-powered water pump for {0} in dry areas. I want to make a {1} by saving both water and energy. I need to get some {2} from my science teacher before the final model. I hope I can get the final model before the {3}.",
+      blanks: [
+        { a: "farms", why: "farms = مزارع، والمضخة الشمسية للمزارع في المناطق الجافة." },
+        { a: "difference", why: "make a difference = يعمل فرق حقيقي." },
+        { a: "feedback", why: "feedback = ملاحظات وتقييم، وبتاخده من المدرس." },
+        { a: "deadline", why: "deadline = الموعد النهائي للتسليم." }
+      ]
+    },
+    {
+      words: ["friends", "secretly", "army", "enemy", "smart"],
+      text: "Ahmed Idris was a brave Nubian soldier in the Egyptian {0}. He served in the Border Guard during the 1970s. In 1973, before the October War, he suggested using the Nubian language as a secret code for the army. His idea was very {1} because the Nubian language was not written and was only known by Nubian people. The {2} could not understand it. Thanks to his idea, the Egyptian army sent messages safely and {3}.",
+      blanks: [
+        { a: "army", why: "the Egyptian army = الجيش المصري." },
+        { a: "smart", why: "very + صفة: smart = ذكي، وفكرته كانت ذكية." },
+        { a: "enemy", why: "the enemy = العدو، وهو اللي ما فهمش الكود." },
+        { a: "secretly", why: "safely and secretly = بأمان وفي سرية، ظرف بعد الفعل." }
+      ]
+    }
+  );
+})();
+/* إضافات كبسولة ليلة الامتحان — القراءة */
+(function () {
+  var D = window.EN;
+  D.reading.push(
+    {
+      title: "٤) الأمان على السوشيال ميديا — Social media safety",
+      text: "Social media can be fun for children because they can share posts, photos, and videos with friends. However, it is very important to be careful. Some people on the internet are strangers, and they can see information if privacy settings aren't used. Children should share posts only with friends or family they trust. Personal information such as addresses, phone numbers, and school names must never be shared online. Using social media safely protects children's privacy. We mustn't click on unknown links or download unknown files. We should update our apps regularly to stay protected.",
+      mcq: [
+        { n: 1, q: "The underlined word \"protected\" means .........................", o: ["strange", "safe", "important", "careful"], k: 1, why: "protected = محمي = safe. strange معناها غريب، important مهم، careful حريص." },
+        { n: 2, q: "The underlined pronoun \"they\" refers to .........................", o: ["people", "friends", "strangers", "children"], k: 2, why: "they بترجع على strangers، يعني الناس الغريبة اللي على النت هما اللي بيشوفوا معلومات الأطفال." }
+      ],
+      open: [
+        { n: 3, q: "How can children be safe online?", a: "They should share posts only with people they trust, never share personal information, avoid unknown links and files, and update their apps." },
+        { n: 4, q: "What is the main idea of the text?", a: "How children can use social media safely." },
+        { n: 5, q: "What can the children do with social media?", a: "They can share posts, photos and videos with friends." },
+        { n: 6, q: "Give evidence from the text that children may meet people they don't know online.", a: "\"Some people on the internet are strangers.\"" }
+      ]
+    },
+    {
+      title: "٥) الأستاذ علي — Mr. Ali",
+      text: "Mr. Ali is a teacher of English in a prep school. He is kind and helpful, so all students like him. He comes to school at 7 o'clock in the morning to help his students with their homework. He has got a small family. His wife, Mrs. Samira is a doctor. They have a son called Salah and two daughters Sama and Nada. Salah is going to be a dentist. Sama likes English and science. She wants to be a doctor like her mother. Nada is the youngest daughter. She wants to be a computer programmer. They are a happy family.",
+      mcq: [
+        { n: 1, q: "Mr. Ali is a teacher of ......................... in a prep school.", o: ["history", "English", "Arabic", "math"], k: 1, why: "النص بيقول في أول جملة Mr. Ali is a teacher of English." },
+        { n: 2, q: "The underlined word \"happy\" can be replaced with .........................", o: ["upset", "angry", "sad", "glad"], k: 3, why: "happy = glad = مبسوط. upset وangry وsad كلهم عكس happy." }
+      ],
+      open: [
+        { n: 3, q: "What does Sama want to be?", a: "She wants to be a doctor like her mother." },
+        { n: 4, q: "What does the underlined pronoun \"He\" refer to?", a: "It refers to Mr. Ali." },
+        { n: 5, q: "When does Mr. Ali come to school?", a: "At 7 o'clock in the morning." },
+        { n: 6, q: "Why do you think all students like Mr. Ali?", a: "Because he is kind and helpful." }
+      ]
+    },
+    {
+      title: "٦) قارة أفريقيا — Africa",
+      text: "Africa is the second-largest continent in the world, with a population of 1.3 billion people. It is a great continent, with over 2,000 languages spoken and over 50 different countries. Africa is home to some of the most interesting wildlife on the planet, including lions, elephants, giraffes, and zebras. It is also a continent of great natural beauty, with amazing landscapes such as the Sahara Desert, the Serengeti National Park, and the Victoria Falls. It is home to some of the fastest-growing economies in the world. Africa is also a continent of rich resources, including oil, gas, and minerals.",
+      mcq: [
+        { n: 1, q: "The underlined pronoun \"It\" refers to .........................", o: ["Africa", "desert", "population", "world"], k: 0, why: "It بترجع على Africa، لأن أول جملة في النص بتتكلم عن قارة أفريقيا." },
+        { n: 2, q: "The underlined word \"rich\" can be replaced by the word .........................", o: ["cheap", "valuable", "shiny", "dull"], k: 1, why: "rich = غني = valuable. cheap رخيص، shiny لامع، dull باهت." }
+      ],
+      open: [
+        { n: 3, q: "What does wildlife in Africa include?", a: "Lions, elephants, giraffes and zebras." },
+        { n: 4, q: "What's the main idea of the passage?", a: "Africa is a great continent with rich wildlife, natural beauty and resources." },
+        { n: 5, q: "How many languages are spoken in Africa?", a: "Over 2,000 languages." },
+        { n: 6, q: "Give evidence from the text that Africa has great natural beauty.", a: "It has amazing landscapes such as the Sahara Desert, the Serengeti National Park and the Victoria Falls." }
+      ]
+    }
+  );
+})();
+/* إضافات كبسولة ليلة الامتحان — القصة وإعادة الصياغة */
+(function () {
+  var D = window.EN;
+  D.story.push(
+    { n: 41, q: "Why is it important to persevere when facing challenges?", a: "Because if we don't give up, we can fix our problems and succeed, just like Amal fixed her robot." },
+    { n: 42, q: "How can one person's actions inspire others?", a: "Like Amal, one person's hard work can inspire others to follow their dreams, express themselves and help one another." },
+    { n: 43, q: "Why did Amal feel proud?", a: "Not because she won a prize, but because she expressed herself honestly, used digital tools responsibly and showed empathy to others." },
+    { n: 44, q: "What would you do if your friends refused to listen to your ideas? Why?", a: "I would explain my ideas calmly and listen to theirs, because we should work together and listen to everyone's ideas." },
+    { n: 45, q: "What did the four friends find?", a: "They found an old map that showed a \"Hidden Island\" across the sea." },
+    { n: 46, q: "What did the four friends become known as?", a: "\"The Island Explorers\"." }
+  );
+  D.rewrite.push(
+    { n: 41, q: "The boys are playing football in the garden.", kw: "Look", a: "Look! The boys are playing football in the garden.", why: "Look! بتستخدم مع المضارع المستمر للتنبيه على حاجة بتحصل دلوقتي." },
+    { n: 42, q: "I have arranged to meet my friends tonight.", kw: "am", a: "I am meeting my friends tonight.", why: "الترتيب المستقبلي بياخد المضارع المستمر + ظرف وقت مستقبلي." },
+    { n: 43, q: "Look! They are traveling by train.", kw: "at the moment", a: "They are traveling by train at the moment.", why: "at the moment = في الوقت الحالي، وبتيجي في آخر الجملة مع المضارع المستمر." },
+    { n: 44, q: "He has prepared to watch TV today.", kw: "watching", a: "He is watching TV today.", why: "prepared to + مصدر بتتحول للمضارع المستمر is watching." },
+    { n: 45, q: "You should do your homework on time.", kw: "Your homework", a: "Your homework should be done on time.", why: "المفعول يبقى مبتدأ + should be + التصريف التالت (done)." },
+    { n: 46, q: "People use the internet every day.", kw: "is used", a: "The internet is used every day.", why: "مبني للمجهول: المفعول يتقدم + is used، والفاعل People بيتشال." },
+    { n: 47, q: "We should keep our country clean.", kw: "be", a: "Our country should be kept clean.", why: "should + be + التصريف التالت (kept)." },
+    { n: 48, q: "Photos can be shared online.", kw: "People", a: "People can share photos online.", why: "تحويل من المجهول للمعلوم: People + can + الفعل في المصدر." },
+    { n: 49, q: "Thousands of tourists visit the Pyramids every year.", kw: "by", a: "The Pyramids are visited by thousands of tourists every year.", why: "مبني للمجهول + by + الفاعل." },
+    { n: 50, q: "My room is kept clean to stay safe.", kw: "I", a: "I keep my room clean to stay safe.", why: "من المجهول للمعلوم: I + المضارع البسيط keep." },
+    { n: 51, q: "Nora eats pizza every day.", kw: "eaten", a: "Pizza is eaten by Nora every day.", why: "is + eaten (التصريف التالت) + by Nora." },
+    { n: 52, q: "People create a digital trail when using the internet.", kw: "A digital trail", a: "A digital trail is created when using the internet.", why: "المفعول يبقى مبتدأ + is created." },
+    { n: 53, q: "I was tired last week.", kw: "ago", a: "I was tired a week ago.", why: "last week = a week ago، و ago بتيجي بعد المدة." },
+    { n: 54, q: "We walked through the museum. We saw a famous artist.", kw: "while", a: "While we were walking through the museum, we saw a famous artist.", why: "While + الماضي المستمر للحدث الطويل، والماضي البسيط للحدث القصير." },
+    { n: 55, q: "While I was on holiday, I went on a trip to the desert.", kw: "During", a: "During my holiday, I went on a trip to the desert.", why: "During + اسم (my holiday) بدل While + جملة." },
+    { n: 56, q: "Maybe we should plant new trees.", kw: "How about", a: "How about planting new trees?", why: "How about + الفعل + ing." },
+    { n: 57, q: "While I was sleeping, the doorbell rang.", kw: "During", a: "During my sleep, the doorbell rang.", why: "During + اسم (my sleep) بدل While + جملة." },
+    { n: 58, q: "How about going fishing tomorrow?", kw: "I suggest", a: "I suggest going fishing tomorrow.", why: "suggest + الفعل + ing." },
+    { n: 59, q: "As we were riding bikes, Ali broke his leg.", kw: "When", a: "When we were riding bikes, Ali broke his leg.", why: "When بتحل محل As مع الماضي المستمر." },
+    { n: 60, q: "Although it was raining, we went to the park.", kw: "but", a: "It was raining, but we went to the park.", why: "Although + جملة = جملة , but جملة." },
+    { n: 61, q: "The museum was crowded. We still enjoyed the visit.", kw: "Although", a: "Although the museum was crowded, we still enjoyed the visit.", why: "Although بتربط الجملتين المتضادتين في جملة واحدة." },
+    { n: 62, q: "I was happy. I won the first prize.", kw: "because", a: "I was happy because I won the first prize.", why: "because + السبب بعد النتيجة." },
+    { n: 63, q: "Ahmed studied hard. He got an excellent grade.", kw: "so", a: "Ahmed studied hard, so he got an excellent grade.", why: "so + النتيجة بعد السبب." },
+    { n: 64, q: "They played well, but they lost the game.", kw: "Although", a: "Although they played well, they lost the game.", why: "but = Although، وبتيجي في أول الجملة." },
+    { n: 65, q: "She can't paint well. She is great at drawing.", kw: "but", a: "She can't paint well, but she is great at drawing.", why: "but بتربط جملتين متضادتين." },
+    { n: 66, q: "The artist was very creative, so his work was amazing.", kw: "because", a: "His work was amazing because the artist was very creative.", why: "النتيجة الأول + because + السبب." },
+    { n: 67, q: "Cairo is nearer to me than Alexandria.", kw: "Alexandria", a: "Alexandria is farther from me than Cairo.", why: "nearer to = farther from، والطرفين بيتعكسوا." },
+    { n: 68, q: "Sara is the most hardworking student in the class.", kw: "No student", a: "No student in the class is as hardworking as Sara.", why: "the most + اسم = No + اسم + as ... as." },
+    { n: 69, q: "Nothing is more important than health.", kw: "the most important", a: "Health is the most important thing.", why: "Nothing is more important than = the most important." },
+    { n: 70, q: "This movie is more exciting than all the other movies I have seen.", kw: "the most", a: "This movie is the most exciting movie I have ever seen.", why: "more ... than all the others = the most ... I have ever seen." },
+    { n: 71, q: "Sara is younger than Youssef.", kw: "Youssef", a: "Youssef is older than Sara.", why: "younger ↔ older، والطرفين بيتعكسوا." },
+    { n: 72, q: "No one in the class is faster than Hamdy.", kw: "fastest", a: "Hamdy is the fastest student in the class.", why: "No one is faster than = the fastest." },
+    { n: 73, q: "She doesn't work hard, so she fails the exam.", kw: "If", a: "If she doesn't work hard, she will fail the exam.", why: "If + المضارع البسيط، والنتيجة will + الفعل في المصدر." },
+    { n: 74, q: "I have enough time. I will join the art club.", kw: "If", a: "If I have enough time, I will join the art club.", why: "الشرط الأول: If + مضارع بسيط + will + مصدر." },
+    { n: 75, q: "I don't have enough money, so I can't buy a present for my brother.", kw: "If", a: "If I have enough money, I will buy a present for my brother.", why: "النفي بيتشال في جملة الشرط، والنتيجة تبقى will + مصدر." },
+    { n: 76, q: "Practice a lot, or you'll lose the final match.", kw: "If", a: "If you don't practice a lot, you will lose the final match.", why: "الأمر + or = If you don't." }
+  );
+})();
+/* إضافات كبسولة ليلة الامتحان — الحوار والبراجرافات */
+(function () {
+  var D = window.EN;
+  D.dialogues.push(
+    {
+      title: "٨) Wael and Basant are talking about social media.",
+      lines: [
+        { w: "Basant", t: "What do Gen Alpha use social media for?" },
+        { w: "Wael", t: "They use it to learn about the world and connect with others." },
+        { w: "Basant", b: 1, a: "Do they use it wisely?", why: "الرد بيقول No, I think they use it carelessly، فالسؤال لازم يكون بـ Do عن الاستخدام الواعي." },
+        { w: "Wael", t: "No, I think they use it carelessly." },
+        { w: "Basant", b: 2, a: "What might happen if they use it too much?", why: "الرد بيتكلم عن ضرر الشاشة الزيادة، فالسؤال عن اللي ممكن يحصل." },
+        { w: "Wael", t: "Too much screen time might hurt their eyes and waste their time." },
+        { w: "Basant", t: "What should parents do?" },
+        { w: "Wael", t: "They should help their children limit screen time." },
+        { w: "Basant", b: 3, a: "I agree with you. That's a good idea.", why: "ده تعليق ختامي مناسب بعد النصيحة." }
+      ]
+    },
+    {
+      title: "٩) Amira asks Sara how to stay safe online.",
+      lines: [
+        { w: "Amira", t: "Hi Sara, how do you stay safe online?" },
+        { w: "Sara", t: "I try to use a strong password." },
+        { w: "Amira", t: "That's good." },
+        { w: "Amira", b: 1, a: "What else do you do to stay safe?", why: "بعد That's good بنسأل عن حاجة تانية بتعملها." },
+        { w: "Sara", t: "I check my privacy settings." },
+        { w: "Amira", b: 2, a: "Do you share your personal information online?", why: "الرد No, I never share... فالسؤال لازم يكون بـ Do." },
+        { w: "Sara", t: "No, I never share my personal information." },
+        { w: "Amira", t: "Great! What should a strong password include?" },
+        { w: "Sara", b: 3, a: "It should include letters and numbers.", why: "السؤال عن مكونات الباسورد القوي، والرد بيقول Letters and numbers." },
+        { w: "Amira", t: "Letters and numbers, excellent! You are very careful online." }
+      ]
+    },
+    {
+      title: "١٠) Hala and Manar are talking about a challenge.",
+      lines: [
+        { w: "Hala", t: "Have you ever faced a challenge before, Manar?" },
+        { w: "Manar", b: 1, a: "Yes, I have.", why: "سؤال بـ Have you ever، فالرد Yes, I have." },
+        { w: "Hala", b: 2, a: "What was your challenge?", why: "الرد My challenge was understanding grammar lessons، فالسؤال عن نوع التحدي." },
+        { w: "Manar", t: "My challenge was understanding grammar lessons." },
+        { w: "Hala", b: 3, a: "How did you overcome it?", why: "الرد I overcame it by watching videos، فالسؤال عن طريقة التغلب عليه." },
+        { w: "Manar", t: "I overcame it by watching videos and practicing with a friend." },
+        { w: "Hala", t: "Does it really help you?" },
+        { w: "Manar", t: "Yes, it really helped me a lot." },
+        { w: "Hala", t: "Well done, Manar." },
+        { w: "Manar", t: "Thank you, Hala." }
+      ]
+    },
+    {
+      title: "١١) Hamdy and Khalid are talking about art.",
+      lines: [
+        { w: "Hamdy", t: "What kind of art do you like?" },
+        { w: "Khalid", b: 1, a: "I like sculptures.", why: "الرد اللي بعده Sculptures! فالإجابة عن نوع الفن اللي بيحبه." },
+        { w: "Hamdy", t: "Sculptures! Why is art considered a world language?" },
+        { w: "Khalid", t: "Because it expresses feelings and emotions." },
+        { w: "Hamdy", b: 2, a: "What do we learn from art?", why: "الرد We learn to be creative، فالسؤال بـ What do we learn." },
+        { w: "Khalid", t: "We learn to be creative and express our feelings correctly." },
+        { w: "Hamdy", b: 3, a: "How can art bring people together?", why: "الرد Art can bring people together through galleries، فالسؤال بـ How." },
+        { w: "Khalid", t: "Art can bring people together through galleries that attract visitors from around the world." }
+      ]
+    },
+    {
+      title: "١٢) Samy and Ehab are talking about Sharm el Sheikh.",
+      lines: [
+        { w: "Samy", t: "Have you ever visited Sharm el Sheikh?" },
+        { w: "Ehab", b: 1, a: "Yes, I have. It is famous for its beautiful beaches.", why: "سؤال بـ Have you ever، فالرد يبدأ Yes, I have + معلومة عن المكان." },
+        { w: "Samy", b: 2, a: "What is the weather like there in winter?", why: "الرد In winter, it is usually sunny and warm، فالسؤال عن الجو." },
+        { w: "Ehab", t: "In winter, it is usually sunny and warm during the day, but cool at night." },
+        { w: "Samy", b: 3, a: "What can you see there?", why: "الرد I can see coral reefs، فالسؤال عن اللي بيشوفه هناك." },
+        { w: "Ehab", t: "I can see coral reefs, the Red Sea, and beautiful beaches." },
+        { w: "Samy", t: "What can people do there?" },
+        { w: "Ehab", t: "They can go diving, snorkeling, and take boat trips." },
+        { w: "Samy", t: "Is Sharm el Sheikh an interesting place?" },
+        { w: "Ehab", t: "Yes, it is. It is a great place to relax and enjoy nature." }
+      ]
+    },
+    {
+      title: "١٣) Sara and Salma are discussing a problem.",
+      lines: [
+        { w: "Sara", t: "What is the biggest problem in your daily life?" },
+        { w: "Salma", b: 1, a: "Being late for school.", why: "الرد اللي بعده Being late for school! فالإجابة اسم المشكلة نفسها." },
+        { w: "Sara", t: "Being late for school!" },
+        { w: "Sara", b: 2, a: "How did you solve this problem?", why: "الرد I started sleeping early، فالسؤال عن طريقة الحل." },
+        { w: "Salma", t: "I started sleeping early and preparing my school bag the night before." },
+        { w: "Sara", b: 3, a: "How did you feel before and after solving it?", why: "الرد Before solving it, I felt stressed. After solving it, I felt relaxed، فالسؤال عن الإحساس قبل وبعد." },
+        { w: "Salma", t: "Before solving it, I felt stressed. After solving it, I felt relaxed." },
+        { w: "Sara", t: "That's great, Salma." },
+        { w: "Salma", t: "Thank you, Sara." }
+      ]
+    }
+  );
+  D.paragraphs.push(
+    {
+      topics: "Your digital habits",
+      text: "I use digital devices every day, but I try to use them wisely. In the morning, I check my messages for a few minutes, then I put my phone away and go to school. After school, I use the internet to do my homework and watch educational videos. I never share my personal information online, and I always use strong passwords. I also limit my screen time to two hours a day because too much screen time is bad for my eyes and health. At the weekend, I spend time with my family and play sports. Good digital habits help me stay safe and healthy."
+    },
+    {
+      topics: "How to protect your online identity",
+      text: "Our online identity is very important, so we must protect it carefully. First, we should use strong passwords that include letters, numbers and symbols, and we should never share them with anyone. Second, we mustn't post personal information such as our address, phone number or school name. Third, we should check our privacy settings so that only our friends and family can see our posts. We also shouldn't click on unknown links or download files from websites we don't trust. Finally, we should update our apps regularly because hackers can use old software. If we follow these tips, we will stay safe online."
+    },
+    {
+      topics: "Why it is important to show determination when facing challenges",
+      text: "Everyone faces challenges in life, such as difficult lessons, sports competitions or personal problems. Showing determination is very important when facing these challenges. Determined people don't give up when things get hard. Instead, they keep trying, learn from their mistakes and look for different solutions. For example, when I found grammar lessons difficult, I didn't give up. I watched videos, practiced every day and asked my teacher for help. Finally, I overcame this challenge and got high marks. Determination also gives us courage and confidence. It helps us achieve our dreams and makes us proud of ourselves. So, we should never give up."
+    },
+    {
+      topics: "Your visit to an art exhibition",
+      text: "Last month, I visited an art exhibition in Cairo with my family. It was held in a big gallery near the Nile. When we arrived, we saw many colorful paintings and amazing sculptures made by young Egyptian artists. My favourite artwork was a stone sculpture of a farmer. It was a symbol of hard work and hope. I also saw beautiful paintings of the Pyramids and the Nile. The artists explained how they express their feelings and ideas through art. I took many photos and bought a small painting as a souvenir. It was a meaningful day, and I learned that art is a world language."
+    },
+    {
+      topics: "Landmarks in Egypt",
+      text: "Egypt is famous for its amazing landmarks that attract millions of tourists every year. The most famous landmark is the Pyramids of Giza. They are one of the Seven Wonders of the Ancient World. Near the Pyramids, you can see the Great Sphinx. In Luxor, there are Karnak Temple and the Valley of the Kings, where many pharaohs were buried. In Aswan, tourists visit Abu Simbel Temples and the High Dam. Cairo also has the Cairo Tower and the Grand Egyptian Museum. These landmarks show Egypt's great history and culture, so we must protect them for future generations."
+    },
+    {
+      topics: "Your role model inventors",
+      text: "My role model is the Egyptian engineer Hany Azer. He was born in Tanta and later moved to Germany. He worked as the chief engineer of the Berlin Main Station, one of the largest train stations in Europe. He faced many challenges, but he never gave up. He is also known for supporting science and young inventors in Egypt. I admire him because he is hardworking, creative and determined. He has made a great impact in the world of civil engineering. I hope to become an engineer like him one day and invent useful things that help people and make a difference in the world."
+    }
+  );
+})();
+
+</script>
 <script src="exam-night.js?v=20261228a"></script>
 </body>
 </html>
