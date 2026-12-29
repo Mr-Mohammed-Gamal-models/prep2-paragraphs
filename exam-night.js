@@ -11,6 +11,10 @@
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function mix(s) { return esc(s).replace(/[A-Za-z][A-Za-z0-9'’\-]*(?: [A-Za-z][A-Za-z0-9'’\-]*)*/g, function (m) { return '<span class="en">' + m + '</span>'; }); }
   function norm(s) { return String(s).toLowerCase().replace(/[\u2019\u2018]/g, "'").replace(/[.,!?;:"'()]/g, "").replace(/\s+/g, " ").trim(); }
+/* مقارنة عادلة: علامات الترقيم والمسافات وحالة الحروف مش بتأثر على الدرجة */
+function sqz(s){return String(s==null?"":s).toLowerCase().replace(/[\u2019\u2018\u201c\u201d`\u00b4]/g,"").replace(/[^0-9a-z\u0600-\u06FF]+/g,"")}
+function sqzEq(a,b){var x=sqz(a);return !!x&&x===sqz(b)}
+  function accHit(acc, v){ if(acc.map(norm).indexOf(norm(v))>-1) return true; return acc.some(function(a){return sqzEq(a,v)}); }
   function L(i) { return String.fromCharCode(97 + i); }
 
   var total = 0, right = 0;
@@ -54,7 +58,7 @@
         var n = +p, id = "g" + bi + "_" + n;
         var acc = Array.isArray(b.blanks[n].a) ? b.blanks[n].a : [b.blanks[n].a];
         var v = ST.gap[id] || "";
-        var cls = "gap" + (v && acc.map(norm).indexOf(norm(v)) > -1 ? " right" : "");
+        var cls = "gap" + (v && accHit(acc, v) ? " right" : "");
         html += '<input class="' + cls + '" data-gap="' + id + '" data-a="' + esc(JSON.stringify(acc)) + '" data-bi="' + bi + '" data-n="' + n + '" value="' + esc(v) + '" placeholder="…" autocomplete="off" spellcheck="false">';
       } else { html += esc(p); }
     });
@@ -189,7 +193,7 @@
       var acc = [];
       try { acc = JSON.parse(t.getAttribute("data-a")); } catch (e) { acc = [t.getAttribute("data-a")]; }
       ST.gap[id] = t.value; save();
-      if (acc.map(norm).indexOf(norm(t.value)) > -1) { t.classList.add("right"); t.classList.remove("wrong"); }
+      if (accHit(acc, t.value)) { t.classList.add("right"); t.classList.remove("wrong"); }
       else { t.classList.remove("right"); if (t.value.trim()) t.classList.add("wrong"); else t.classList.remove("wrong"); }
     } else if (t.hasAttribute && t.hasAttribute("data-open")) { ST.open[t.getAttribute("data-open")] = t.value; save(); }
     else if (t.hasAttribute && t.hasAttribute("data-rw")) { ST.rw[t.getAttribute("data-rw")] = t.value; save(); }
@@ -201,7 +205,7 @@
     if (t.hasAttribute && t.hasAttribute("data-gap")) {
       var acc2 = [];
       try { acc2 = JSON.parse(t.getAttribute("data-a")); } catch (e) { acc2 = [t.getAttribute("data-a")]; }
-      if (t.value.trim() && acc2.map(norm).indexOf(norm(t.value)) === -1) { t.classList.add("wrong"); t.classList.remove("right"); }
+      if (t.value.trim() && !accHit(acc2, t.value)) { t.classList.add("wrong"); t.classList.remove("right"); }
     }
   }, true);
 
